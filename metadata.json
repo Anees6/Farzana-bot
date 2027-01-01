@@ -1,0 +1,6 @@
+{
+  "name": "FARZANA",
+  "description": "Premium real-time AI voice calling agent with natural Malayalam and English conversation, barge-in interruption, Wikipedia visual cards, 100 luxury UI style concepts, and a secure admin panel.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
